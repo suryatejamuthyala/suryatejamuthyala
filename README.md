@@ -145,7 +145,7 @@ A comprehensive technical deep-dive into building enterprise-grade conversationa
 
 ## 💼 Professional Experience
 
-### 🏢 **Columbia Threadneedle Investments (Ameriprise Financial)**
+### <img src="https://www.google.com/s2/favicons?domain=columbiathreadneedle.com&sz=64" width="22" height="22" alt="Columbia Threadneedle logo" /> **Columbia Threadneedle Investments (Ameriprise Financial)**
 📍 **Charlotte, NC**
 
 #### 🎯 **Senior Software Engineer – Enterprise AI Platform Architect & Technical Product Owner** | *Oct 2023 - Present*
@@ -175,7 +175,7 @@ A comprehensive technical deep-dive into building enterprise-grade conversationa
 
 *Environment: Tableau, DevExtreme, React, TypeScript, Redux, Vue.js, AWS (Redshift, Aurora, Lambda, Cognito), C# .NET, Kafka, BlackRock Aladdin*
 
-### 🏦 **Wells Fargo**
+### <img src="https://www.google.com/s2/favicons?domain=wellsfargo.com&sz=64" width="22" height="22" alt="Wells Fargo logo" /> **Wells Fargo**
 📍 **Charlotte, NC**
 #### 💸 **SWIFT Consultant / Full-Stack Developer** | *Jul 2020 - Oct 2021*
 - 🔄 **Traded Products Data**: Delivered data transformation and reconciliation workflows for FX, Fixed Income and Derivatives feeding capital and risk reporting; integrated Finastra LoanIQ with FircoSoft and Actimize for sanctions screening and risk
@@ -183,7 +183,7 @@ A comprehensive technical deep-dive into building enterprise-grade conversationa
 
 *Environment: Java, Kafka, IBM MQ, Oracle, SWIFT ISO 20022, React, Volante VolPay, Finastra LoanIQ, FircoSoft, Actimize*
 
-### 📈 **Loomis Sayles & Company (Natixis)**
+### <img src="https://www.google.com/s2/favicons?domain=loomissayles.com&sz=64" width="22" height="22" alt="Loomis Sayles logo" /> **Loomis Sayles & Company (Natixis)**
 📍 **Boston, MA**
 #### 🎯 **UI / Full-Stack Developer** | *Jun 2019 - Jul 2020*
 - 🔄 **Modernization**: Led migration of a JSP monolith to React and Node.js microservices (20+ screens, TypeScript, 85% test coverage) and built a 50-component React library that cut feature delivery time by **40%**
@@ -191,13 +191,13 @@ A comprehensive technical deep-dive into building enterprise-grade conversationa
 
 *Environment: React, TypeScript, Node.js, Elixir, Python, Java/Spring, PostgreSQL, PL/SQL, Tableau, AWS Lambda, BlackRock Aladdin, Finastra LoanIQ, Camunda*
 
-### 🚗 **Toyota Connected**
+### <img src="https://www.google.com/s2/favicons?domain=toyotaconnected.com&sz=64" width="22" height="22" alt="Toyota Connected logo" /> **Toyota Connected**
 📍 **Remote**
 #### 💻 **Full-Stack Developer / Production Support** | *Oct 2018 - Jun 2019*
 - ⚡ **Real-time Ingestion**: Architected real-time ingestion on AWS Kinesis and Lambda, integrated Toyota Connected and ALDOT crash data, and delivered Vue.js, Node.js and Java 8/Spring Boot applications
 - ☁️ **Operations**: Managed AWS infrastructure (EMR, Airflow, EC2, SQS, SNS, Athena, RDS) with 24/7 on-call production support through VictorOps and PagerDuty
 
-### 📡 **Verizon Wireless**
+### <img src="https://www.google.com/s2/favicons?domain=verizon.com&sz=64" width="22" height="22" alt="Verizon logo" /> **Verizon Wireless**
 📍 **Alpharetta, GA**
 #### 🔧 **Full-Stack Developer** | *Feb 2016 - Sep 2018*
 - ☁️ **Cloud Migration**: Migrated on-premises workloads to AWS (EC2, S3, Lambda, Aurora, IAM) in a lift-and-shift
