@@ -1,8 +1,8 @@
 # Hi 👋 My name is Surya Teja Muthyala
-## Senior Software Engineer | Enterprise AI Platform Architect | Technical Product Owner | AWS & Agentic AI
+## Senior Software Engineer | Enterprise AI Platform Architect | Agentic AI on AWS, Azure & GCP
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=0891B2&width=650&lines=Senior+Software+Engineer;Enterprise+AI+Platform+Architect;Technical+Product+Owner;Amazon+Bedrock+AgentCore+%26+MCP;OAuth%2FOBO+%26+Entra+ID+Identity;11%2B+Years+Experience" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=0891B2&width=650&lines=Senior+Software+Engineer;Enterprise+AI+Platform+Architect;Technical+Product+Owner;Amazon+Bedrock+AgentCore+%26+MCP;Agentic+AI+on+AWS%2C+Azure+%26+GCP;OAuth%2FOBO+%26+Entra+ID+Identity;11%2B+Years+Experience" alt="Typing SVG" />
 </div>
 
 ---
@@ -20,13 +20,13 @@
 
 ## 🚀 Professional Summary
 
-🎯 **Senior Software Engineer and enterprise AI platform architect with 11+ years of experience** building secure software, data and analytics solutions for financial-services and Fortune 500 organizations. Currently leads architecture and technical delivery for enterprise AI assistant and agent-platform capabilities at **Columbia Threadneedle Investments**, including Amazon Bedrock AgentCore, Microsoft Entra ID, OAuth/OBO identity flows, MCP integrations, governed data access and AWS-based deployment patterns. Blends hands-on engineering, technical product ownership and cross-functional leadership to translate business requirements into reusable, production-ready platforms. **PMP, CKAD and three AWS certifications.**
+🎯 **Senior Software Engineer and enterprise AI platform architect with 11+ years of experience** building secure software, data and analytics solutions for financial-services and Fortune 500 organizations. Currently leads architecture and technical delivery for enterprise AI assistant and agent-platform capabilities at **Columbia Threadneedle Investments**, including Amazon Bedrock AgentCore, Microsoft Entra ID, OAuth/OBO identity flows, MCP integrations, RAG, governed data access and AWS-based deployment patterns, with Azure OpenAI and Azure AI Foundry models and cloud-portable agent designs for Google Cloud Vertex AI and Gemini. Blends hands-on engineering, technical product ownership and cross-functional leadership to translate business requirements into reusable, production-ready platforms. **PMP, CKAD and three AWS certifications.**
 
 ### 🌟 Key Highlights
 - 🏛️ **Enterprise AI platform leadership**: Own architecture direction and technical delivery for reusable AI assistant, agent, authentication and MCP capabilities supporting investment, research, risk and operations use cases.
 - 📋 **Technical product ownership**: Translate stakeholder needs into roadmaps, phased MVPs, architecture decisions, delivery milestones, user stories, acceptance criteria and production-readiness plans.
 - 🔐 **Identity and platform security**: Design Microsoft Entra ID registrations, audience-specific access tokens, delegated OAuth/OBO flows, least-privilege authorization and secure secret-management patterns across multi-hop agent architectures.
-- 🤖 **Agentic AI architecture**: Architect Amazon Bedrock AgentCore Runtime and Gateway patterns, LangGraph and AWS Strands agents, MCP tools, RAG, A2A/AG-UI integration and React/TypeScript streaming experiences.
+- 🤖 **Agentic AI architecture**: Architect Amazon Bedrock AgentCore Runtime and Gateway patterns, LangGraph and AWS Strands agents, MCP tools, RAG, A2A/AG-UI integration and React/TypeScript streaming experiences, with portable designs for Azure AI Foundry Agent Service and Google Vertex AI Agent Builder and ADK.
 - 🛡️ **Governance and production controls**: Define deterministic authorization, provenance, evaluation, guardrail, observability and audit patterns for regulated enterprise AI workloads.
 - 💼 **Financial data and engineering depth**: Deliver cloud, API and data solutions spanning AWS, Kubernetes, Snowflake, Bloomberg, FactSet, Aladdin, fixed income analytics and traded-products workflows.
 
@@ -37,8 +37,8 @@
 | | | |
 |---|---|---|
 | 🚀 Forward Deployed Engineering | 📋 Technical Product Owner (Agile, PMP) | 🧠 Executive Advisory & AI Roadmaps |
-| 📐 Looker/LookML Semantic Layer Design | 📊 Embedded Analytics & Access Controls | 🗄️ BigQuery, Dataform & dbt Architecture |
-| 🧾 Data Catalog, Lineage & Governance | ☁️ AWS Data: Glue, Athena, Redshift | 💬 LLM-Grounded Conversational Analytics |
+| ☁️ Multi-Cloud Agentic AI (AWS, Azure, GCP) | 🔎 RAG, Embeddings & Vector Search | 🗄️ BigQuery, Dataform & dbt Architecture |
+| 🧾 Data Catalog, Lineage & Governance | 🔌 MCP, A2A & Tool-Calling Integration | 💬 LLM-Grounded Conversational Analytics |
 | 🤖 AI Agents & RAG (LangGraph, Strands) | 🛡️ Governed AI (NIST AI RMF, ISO 42001) | 🧪 Customer-Facing POC to Production |
 | ⚠️ Risk, Issue & Escalation Management | 👥 CoE, Enablement & Adoption Metrics | 🏗️ Solution Architecture & Design Reviews |
 
@@ -77,8 +77,11 @@ A comprehensive technical deep-dive into building enterprise-grade conversationa
 - 🐍 Build and guide Python-based agent workflows using **LangGraph** and **AWS Strands**, including state management, checkpoints, tool orchestration, human-in-the-loop controls, evaluation and deployment patterns
 - 🔌 Develop reusable **MCP** integration patterns exposing governed APIs and data services as schema-validated, authorization-aware tools, with RAG and source citations for research and earnings-transcript workflows
 - 💬 Lead integration of **A2A and AG-UI** patterns with a streaming React/TypeScript experience for conversational analytics and multi-agent workflows
+- 🔀 Route **Azure OpenAI** and **Anthropic Claude** models through the **LiteLLM** gateway with per-use-case model selection, fallback and side-by-side evaluation across providers
+- ☁️ Design cloud-portable agent and MCP tool patterns that map AgentCore Runtime and Gateway to **Azure AI Foundry Agent Service** and **Google Vertex AI Agent Engine and ADK**, keeping Entra ID identity, OBO token exchange and policy enforcement consistent across clouds
+- 🔎 Prototype RAG retrieval with **Azure AI Search** and **Vertex AI Vector Search** for research and earnings-transcript workflows, comparing grounding, citation quality, latency and cost against the AWS baseline
 
-**Tech Stack**: Amazon Bedrock, AgentCore, LiteLLM, Anthropic Claude, LangGraph, AWS Strands, MCP, A2A, AG-UI, Python, React, TypeScript
+**Tech Stack**: Amazon Bedrock, AgentCore, LiteLLM, Anthropic Claude, Azure OpenAI, Azure AI Foundry, Azure AI Search, Google Vertex AI, Gemini, ADK, LangGraph, AWS Strands, MCP, A2A, AG-UI, Python, React, TypeScript
 
 </details>
 
@@ -102,6 +105,7 @@ A comprehensive technical deep-dive into building enterprise-grade conversationa
 - 📊 Designed the governed-metric layer for MBS and fixed income analytics (prepayment, scenario and allocation measures) on Bloomberg, Aladdin, FactSet and Intex loan-level data, served to agents as MCP tools; blueprint maps to LookML views, Explores, PDTs and aggregate awareness on BigQuery
 - 🔑 Defined identity-driven entitlements: Entra ID groups and claims enforced per user through OBO token exchange, mapped to Looker user attributes, access_filters/access_grants, BigQuery row-level policies and Lake Formation LF-Tags
 - ✅ Architected traded-products data pipelines (Fixed Income, Derivatives, Repo, FX, Equities) achieving **99.9% data accuracy** for regulatory submissions, plus AWS Glue ETL from EDGAR, Intex and LexisNexis
+- 🖥️ Embedded governed analytics widgets per asset class in the React/TypeScript portal under each user's Entra claims, and designed the embedded-analytics pattern for Looker signed embedding and the Embed SDK, with Quick Sight as the AWS equivalent
 - 📈 Modernized fixed income reporting with React/DevExtreme dashboards on Aladdin data and Apollo GraphQL subscriptions (**45% fewer API calls**)
 
 **Tech Stack**: AWS Glue, Athena, Snowflake, BigQuery/Looker (design), Apollo GraphQL, React, DevExtreme, Aladdin, Bloomberg, FactSet, Intex
@@ -151,10 +155,11 @@ A comprehensive technical deep-dive into building enterprise-grade conversationa
 - 🧠 **Executive Advisory**: Present architecture options, delivery dependencies, security risks and build-versus-buy trade-offs to engineering leaders, business stakeholders and governance partners
 - 📚 **Reusable Patterns**: Create reference architectures, playbooks and platform patterns for agent development, authentication, MCP integration, streaming UI and production observability
 - 🔐 **Identity Architecture**: Coordinate Entra ID registrations, delegated scopes, OAuth provider configuration, CyberArk onboarding and AWS Secrets Manager integration; design audience-specific OAuth/OBO flows across multi-hop agent architectures
+- ☁️ **Multi-Cloud Agentic AI**: Route Azure OpenAI and Anthropic Claude through LiteLLM and design cloud-portable agent patterns for Azure AI Foundry and Google Vertex AI / ADK
 - 🛡️ **Governed AI**: Built Hayzer (Entra ID broker) and defined provenance, evaluation, guardrail and audit controls aligned with NIST AI RMF and ISO/IEC 42001
 - 🚪 **API Platform**: Operated Kong and AWS API Gateway for 100+ microservices serving 10M+ daily requests at sub-100ms p99
 
-*Environment: AWS (Bedrock, AgentCore, Lambda, EKS, API Gateway, Glue, Athena, S3, DynamoDB, CDK, CloudWatch, X-Ray), Anthropic Claude, LangGraph, AWS Strands, MCP, A2A, AG-UI, Python, TypeScript, React, Node.js, Elixir/Phoenix, .NET, Kong, OAuth 2.0/OIDC, Microsoft Entra ID, Azure OpenAI, Terraform, Kubernetes, GitHub Actions, Aladdin, Bloomberg, FactSet, Intex, Charles River*
+*Environment: AWS (Bedrock, AgentCore, Lambda, EKS, API Gateway, Glue, Athena, S3, DynamoDB, CDK, CloudWatch, X-Ray), Anthropic Claude, LangGraph, AWS Strands, MCP, A2A, AG-UI, Python, TypeScript, React, Node.js, Elixir/Phoenix, .NET, Kong, OAuth 2.0/OIDC, Microsoft Entra ID, Azure OpenAI, Azure AI Foundry, Azure AI Search, Google Vertex AI, Gemini, ADK, LiteLLM, Terraform, Kubernetes, GitHub Actions, Aladdin, Bloomberg, FactSet, Intex, Charles River*
 
 #### 🌱 **ESG / Quantitative Developer – Trading Data Pipelines & Analytics** | *Oct 2022 - Oct 2023*
 - ✅ **Data Quality**: Engineered automated data validation pipelines for traded products that cut data quality issues by **40%**, plus real-time monitoring dashboards across Fixed Income, Equities, FX and Derivatives
@@ -215,13 +220,16 @@ A comprehensive technical deep-dive into building enterprise-grade conversationa
 <details open>
 <summary><b>📋 Detailed skills from resume</b></summary>
 
-- 🤖 **Agentic AI, GenAI & LLMs**: LangGraph, AWS Strands Agents SDK, Amazon Bedrock and AgentCore (Runtime, Gateway, Identity 2LO/3LO, Memory, Observability), MCP servers and tool calling, A2A, AG-UI, agentic workflows, RAG, prompt engineering, LLM evaluation frameworks, Anthropic Claude, Azure OpenAI, LangChain, DSPy
-- 🛡️ **AI Governance & Observability**: provenance envelopes on every agent or model response, evals and regression suites, Bedrock Guardrails, NIST AI RMF and ISO/IEC 42001 control mapping, OpenTelemetry, CloudWatch, X-Ray, Prometheus/Grafana
+- 🤖 **Agentic AI, GenAI & LLMs**: LangGraph, AWS Strands Agents SDK, Amazon Bedrock and AgentCore (Runtime, Gateway, Identity 2LO/3LO, Memory, Observability), MCP servers and tool calling, A2A, AG-UI, agentic workflows, RAG, embeddings and vector search, prompt engineering, LLM evaluation frameworks, multi-agent orchestration, human-in-the-loop, LLMOps, Anthropic Claude, Azure OpenAI, Google Gemini, LiteLLM, LangChain, DSPy, vector databases, ML engineering, MLOps, Claude Enterprise and Claude Code administration
+- 🔷 **Microsoft Azure AI**: Azure OpenAI, Azure AI Foundry (Agent Service, model catalog, evaluations), Azure AI Search (vector and hybrid search, semantic ranking), Semantic Kernel, Azure Functions, Container Apps, API Management, Key Vault, Managed Identity, Microsoft Entra ID
+- 🟢 **Google Cloud AI**: Vertex AI (Gemini models, Agent Builder, Agent Engine, Vector Search, grounding and evaluation), Google Agent Development Kit (ADK), Gemini API, Cloud Run, BigQuery, Pub/Sub, Apigee
+- 🛡️ **AI Governance & Observability**: provenance envelopes on every agent or model response, evals and regression suites, Bedrock Guardrails, NIST AI RMF and ISO/IEC 42001 control mapping, OpenTelemetry, CloudWatch, X-Ray, Prometheus/Grafana, AI governance and Responsible AI; GxP, CSV, HIPAA and GDPR compliance
 - 🔐 **OAuth 2.0 / OIDC & Identity**: authorization code + PKCE, client credentials (2LO), user consent (3LO), OBO / RFC 8693 token exchange, JWT/JWKS, mTLS; Microsoft Entra ID and Active Directory brokering (Hayzer: SCIM, custom OBO configs, downstream token propagation), app roles, Conditional Access, Entra-to-AWS federation
 - ☁️ **AWS Data & Analytics** (hands-on): AWS Glue ETL, Athena, Redshift, Snowflake, Kinesis, EMR, Apache Airflow, S3, PySpark, Kafka, ETL/ELT and streaming pipelines; working knowledge of Quick Sight Topics and RLS, Glue Data Catalog, Lake Formation (LF-Tags) and Amazon SageMaker Catalog
+- 🏞️ **Lakehouse & Cloud Data Warehouse**: Databricks (Apache Spark, Delta Lake), Snowflake (Snowpipe, Streams & Tasks, Snowpark, Cortex), lakehouse and cloud data warehouse architecture, data modeling, ETL/ELT, reusable data products, data quality, metadata and lineage
 - 📐 **Looker & Semantic Layer** (design; working knowledge): semantic modeling and governed metrics; LookML views, Explores, PDTs, aggregate awareness, caching; user attributes, access_filters, access_grants; signed embedding, Embed SDK, Looker API/SDKs; Conversational Analytics; AI-assisted migration scoping from Tableau, Power BI, MicroStrategy and Looker Studio
 - 🗄️ **Google Cloud Data** (design; working knowledge): BigQuery (partitioning, clustering, materialized views, BI Engine, row-level access policies, policy tags), Dataform (SQLX, assertions), dbt Core and dbt platform, Knowledge Catalog (Dataplex) glossary, lineage and data-quality scans
-- 🧰 **Cloud & DevOps**: AWS Bedrock and AgentCore, Lambda, EKS/ECS, API Gateway, IAM/STS, Secrets Manager, CloudWatch, X-Ray, S3, Glue, Athena; Terraform, Jenkins, CDK, Docker, Kubernetes, Kong, Git, GitHub Actions, Bitbucket pipelines, Azure DevOps
+- 🧰 **Cloud & DevOps**: AWS Bedrock and AgentCore, Lambda, EKS/ECS, API Gateway, IAM/STS, Secrets Manager, CloudWatch, X-Ray, S3, Glue, Athena; Terraform, Jenkins, CDK, Docker, Kubernetes, Kong, Git, GitHub Actions, Bitbucket pipelines, Azure DevOps and production CI/CD; Microsoft Azure, Infrastructure as Code (IaC)
 - 💻 **Languages**: Python (expert: FastAPI, Pandas, PySpark, Boto3, pytest), SQL, Elixir (expert: OTP/GenServer, Phoenix/Ecto, Kong plugins), TypeScript/JavaScript (Node.js, Express, React), Java (Spring Boot), C#/.NET; LookML (working knowledge)
 - 🏦 **BI & Financial Platforms**: Tableau, DevExtreme and React dashboards, Apollo GraphQL; BlackRock Aladdin, Bloomberg, FactSet, Intex, Charles River (CRD/CRIMS), Finastra LoanIQ, FIX 4.2, SWIFT (ISO 20022)
 - 📋 **Product Ownership & Engagement Leadership**: product vision and roadmap, backlog prioritization by ROI/TCO, user stories and acceptance criteria, POC/MVP to production, release planning, KPIs and adoption metrics; discovery workshops, stakeholder management, steering committees, RAID logs, vendor escalations; code review, mentoring; Agile/Scrum and hybrid delivery (PMP)
@@ -252,6 +260,11 @@ A comprehensive technical deep-dive into building enterprise-grade conversationa
 <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
 <img src="https://img.shields.io/badge/DSPy-239120?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Azure_OpenAI-0089D0?style=for-the-badge&logo=microsoft-azure&logoColor=white" />
+<img src="https://img.shields.io/badge/Azure_AI_Foundry-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white" />
+<img src="https://img.shields.io/badge/Vertex_AI-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
+<img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
+<img src="https://img.shields.io/badge/Google_ADK-4285F4?style=for-the-badge&logo=google&logoColor=white" />
+<img src="https://img.shields.io/badge/LiteLLM-1C3C3C?style=for-the-badge" />
 <img src="https://img.shields.io/badge/RAG-E97627?style=for-the-badge" />
 </p>
 
@@ -278,6 +291,7 @@ A comprehensive technical deep-dive into building enterprise-grade conversationa
 ### 🗄️ **Data & Analytics**
 <p align="left">
 <img src="https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white" />
+<img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" />
 <img src="https://img.shields.io/badge/AWS_Glue-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white" />
 <img src="https://img.shields.io/badge/Redshift-8C4FFF?style=for-the-badge&logo=amazon-redshift&logoColor=white" />
 <img src="https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white" />
@@ -294,6 +308,8 @@ A comprehensive technical deep-dive into building enterprise-grade conversationa
 ### ☁️ **Cloud & DevOps**
 <p align="left">
 <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" />
+<img src="https://img.shields.io/badge/Microsoft_Azure-0089D6?style=for-the-badge&logo=microsoft-azure&logoColor=white" />
+<img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
 <img src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azure-devops&logoColor=white" />
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
 <img src="https://img.shields.io/badge/Kubernetes-326ce5?style=for-the-badge&logo=kubernetes&logoColor=white" />
@@ -356,6 +372,7 @@ A comprehensive technical deep-dive into building enterprise-grade conversationa
 - 🤖 **Enterprise agent platforms** on Amazon Bedrock AgentCore (Runtime, Gateway, Identity, Memory, Observability)
 - 🔐 **Identity-aware agents** with Microsoft Entra ID, OAuth/OBO token exchange and deterministic policy enforcement outside the LLM
 - 🔌 **MCP integrations** exposing governed APIs and data as schema-validated, authorization-aware tools
+- ☁️ **Cloud-portable agents** across AWS AgentCore, Azure AI Foundry and Google Vertex AI / ADK, with LiteLLM routing across Claude, Azure OpenAI and Gemini
 - 🛡️ **Governed AI** with provenance, evals, guardrails and audit controls mapped to NIST AI RMF and ISO/IEC 42001
 - 📐 **Governed semantic layers** and conversational analytics across AWS, Looker and BigQuery
 - 📝 **Writing technical content** on agentic AI, distributed systems and cloud architecture
