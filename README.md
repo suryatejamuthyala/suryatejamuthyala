@@ -48,10 +48,25 @@
 
 ### 🎯 **Featured Article on Medium**
 <div align="center">
-<a href="https://medium.com/@suryatejamuthyala/building-bedrockflow-a-production-ready-conversational-ai-platform-with-aws-bedrock-phoenix-843362ff6cb7" target="_blank">
-<img src="https://img.shields.io/badge/Read_on_Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium Article" />
+<a href="https://medium.com/@suryatejamuthyala/your-ai-agents-need-their-own-identity-spiffe-and-oauth-in-practice-3e8e7385f2a2" target="_blank">
+<img src="https://img.shields.io/badge/Read_on_Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Read the featured article on Medium" />
+</a>
+<a href="https://github.com/suryatejamuthyala/ms-token-exchange" target="_blank">
+<img src="https://img.shields.io/badge/View_the_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="View the ms-token-exchange repository" />
 </a>
 </div>
+
+#### 🔐 **"Your AI agents need their own identity: SPIFFE and OAuth in practice"**
+
+How to authenticate AI agents without API keys, and how to prove which agent acted for which user:
+- 🪪 **SPIFFE** identities that replace client secrets for agents
+- 🔄 **OAuth 2.0 token exchange (RFC 8693)** that records the user and every agent in the token
+- ☁️ **Amazon Bedrock AgentCore** example across Runtime, Gateway and a second agent
+- 🧪 **Hands-on walkthrough** with [ms-token-exchange](https://github.com/suryatejamuthyala/ms-token-exchange), an authorization server written in Elixir
+
+📖 [**Read the full article →**](https://medium.com/@suryatejamuthyala/your-ai-agents-need-their-own-identity-spiffe-and-oauth-in-practice-3e8e7385f2a2)
+
+### 📚 **More on Medium**
 
 #### 🚀 **"Building BedrockFlow: A Production-Ready Conversational AI Platform with AWS Bedrock + Phoenix"**
 
@@ -389,6 +404,7 @@ A comprehensive technical deep-dive into building enterprise-grade conversationa
 </div>
 
 **Latest Articles:**
+- 🔐 [Your AI agents need their own identity: SPIFFE and OAuth in practice](https://medium.com/@suryatejamuthyala/your-ai-agents-need-their-own-identity-spiffe-and-oauth-in-practice-3e8e7385f2a2)
 - 🚀 [Building BedrockFlow: Production-Ready Conversational AI with AWS Bedrock + Phoenix](https://medium.com/@suryatejamuthyala/building-bedrockflow-a-production-ready-conversational-ai-platform-with-aws-bedrock-phoenix-843362ff6cb7)
 
 *Topics: Agentic AI, AWS Bedrock, Elixir/Phoenix, MCP Protocol, Distributed Systems, Real-time Streaming*
